@@ -251,7 +251,36 @@ padding: 0.4rem 0.2rem;
  body {
 padding-top: 3.5rem;
 }
-  </style>
+  
+/* Homepage reading layout */
+html {box-sizing:border-box;scroll-padding-top:6rem;}
+body {font-family:'Segoe UI',Helvetica,Arial,sans-serif;padding:0 1rem 2rem;animation:none;text-shadow:none;}
+.top-banner {position:sticky;top:0;margin:0 -1rem;width:calc(100% + 2rem);gap:clamp(.5rem,2vw,1.5rem);}
+main {max-width:940px;margin:2rem auto;}
+main h1,main h2,main h3 {animation:none;text-shadow:none;line-height:1.3;max-width:none;}
+main h1 {font-size:clamp(1.9rem,5vw,3rem);}
+main h2 {font-size:clamp(1.3rem,3vw,1.8rem);}
+main h3 {font-size:1.15rem;}
+main p,main li {max-width:none;line-height:1.75;font-size:1rem;}
+main a {color:#b4ddff;text-decoration:underline;text-underline-offset:3px;}
+main a:focus-visible,summary:focus-visible {outline:2px solid #fff;outline-offset:4px;}
+.home-intro,.home-part,.home-evidence,.home-nav {background:rgba(8,18,30,.94);border:1px solid #54728d;border-radius:10px;padding:clamp(16px,4vw,30px);margin:1.5rem 0;overflow-wrap:anywhere;}
+.home-intro h1:first-child,.home-part h2:first-child,.home-evidence h2:first-child {margin-top:0;}
+.home-links {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:12px;}
+.home-links a {display:block;background:#14283b;border:1px solid #54728d;border-radius:6px;padding:14px;text-decoration:none;}
+.home-links a span {display:block;font-size:.9rem;color:#d0eaff;margin-top:5px;}
+.home-nav ol {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:4px 24px;padding-left:1.5rem;}
+.home-nav li {margin:.2rem 0;}
+.home-part h3 {border-top:1px solid #40566b;padding-top:1rem;margin-top:1.8rem;}
+.home-part ul {padding-left:1.4rem;}
+.home-part li {margin:.35rem 0;}
+.home-evidence figure {margin:1rem 0;}
+.home-evidence img {display:block;width:100%;height:auto;border:1px solid #54728d;border-radius:5px;}
+.home-evidence figcaption {font-size:.9rem;margin-top:.5rem;}
+main small {color:#b5c8d9;opacity:1;font-size:.8rem;}
+@media(max-width:480px){main{margin:1rem auto;} .top-banner{padding:.5rem;gap:.5rem;} .top-banner a{font-size:.75rem;} }
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;}}
+</style>
   <meta name="description" content="A personal account of autism, disability support, community housing and systemic accountability in Western Australia, supported by timelines and documentation." />
   <meta name="twitter:card" content="summary_large_image" />
 <script type="application/ld+json">
@@ -304,7 +333,8 @@ padding-top: 3.5rem;
   <a href="/media">HCAU</a>
 </div>
 
-<main>
+<main id="top">
+<section class="home-intro" aria-label="Introduction">
 <h1>Sharing Silence</h1>
 <h3>What happens when silence is no longer an option</h3>
 
@@ -312,7 +342,7 @@ padding-top: 3.5rem;
 <h2>But Not Beaten</h2>
 <h3>THE STORY IS PUBLIC</h3>
 
-<h1>This Is About Accountability, Not Revenge</h1>
+<h2>This Is About Accountability, Not Revenge</h2>
 
 <p>This is my story. It's about what happens when the services and systems meant to provide support fail, and the consequences of trying to get answers.</p>
 
@@ -326,21 +356,23 @@ padding-top: 3.5rem;
 
 <p><strong>I can't change what's happened.</strong> But I can tell my story, ask difficult questions, and work towards making sure others don't have to go through the same thing.</p>
 
-<br><br><hr><br><br><hr><br><br>
+</section>
 
   
 
 
 
+<nav class="home-nav" aria-label="Explore Sharing Silence"><h2>Explore the record</h2><div class="home-links"><a href="/legal"><strong>Legal timeline</strong><span>Correspondence, complaints and court chronology</span></a><a href="/media"><strong>Housing evidence</strong><span>Maintenance, accessibility and original records</span></a><a href="/memoir"><strong>Memoir</strong><span>The personal story behind Sharing Silence</span></a><a href="/asd"><strong>ASD immersive experience</strong><span>A historical representation of my breakdown</span></a><a href="/docs"><strong>Documents</strong><span>Supporting records and offline reading</span></a></div></nav>
+<section class="home-evidence" aria-labelledby="records-heading"><h2 id="records-heading">What the records establish</h2><h3>Program coordination and records</h3><p>The Department of Communities' FOI decision of 16 September 2025 (589–2025) identifies the Mental Health Commission as coordinator of the Independent Living Program. It released eight documents and did not locate records matching certain requested funding, oversight and transition categories.</p><p>The Mental Health Commission's decision of 5 November 2025 (MHC-21574) stated that personal records for the requested 2012–2016 period did not exist within its records. This does not establish that records were destroyed or that other organisations hold none.</p><h3>Written complaint referrals</h3><p>Ruah confirmed Governance referrals on 7 and 30 May 2025. The latter email described an investigation process of up to 15 working days. A legal response followed on 11 June. The <a href="/legal#verified-correspondence">legal evidence summary</a> includes the original correspondence and context.</p><div class="home-links"><figure><a href="/evidence/ruah-governance-may07.webp" target="_blank" rel="noopener noreferrer"><img src="/evidence/ruah-governance-may07.webp" alt="Original email confirming Governance referral on 7 May 2025" loading="lazy" decoding="async"></a><figcaption>7 May 2025 — Governance referral. Select to enlarge.</figcaption></figure><figure><a href="/evidence/ruah-governance-may30.webp" target="_blank" rel="noopener noreferrer"><img src="/evidence/ruah-governance-may30.webp" alt="Original email confirming formal investigation timeframe on 30 May 2025" loading="lazy" decoding="async"></a><figcaption>30 May 2025 — Formal investigation. Select to enlarge.</figcaption></figure></div><p>Original tenancy correspondence and property photographs are available on the <a href="/media">housing evidence page</a>.</p></section>
 <article>
-<h1>Full Combined Master Summary: Ruah Community Services + Housing Choices Australia</h1>
+<h2>Full chronology: Ruah Community Services and Housing Choices Australia</h2>
 <h2>Purpose of this document</h2>
 <p>This document is a consolidated personal chronology and summary of my experiences involving Ruah Community Services, Housing Choices Australia, disability support, housing, mental health and the systems surrounding them.</p>
 <p>It distinguishes, as far as possible, between documented facts, my personal recollection and lived experience, and matters that remain unresolved or cannot be established from the available evidence.</p>
 <p>Where an exact date is known, I use it. Where only an approximate period can presently be established, I identify it as approximate rather than assigning an unsupported date.</p>
 <p>It is not intended to attribute motives where they cannot be established or to suggest that one organisation or event caused every outcome described.</p>
-<hr>
-<h2>PART I: THE FOUNDATION</h2>
+<nav class="home-nav" aria-label="Chronology contents"><h2>Jump to a section</h2><ol><li><a href="#chronology-1">THE FOUNDATION</a></li><li><a href="#chronology-2">APPROXIMATELY 2017 ONWARD</a></li><li><a href="#chronology-3">AROUND 2023</a></li><li><a href="#chronology-4">2025</a></li><li><a href="#chronology-5">EARLY 2026</a></li><li><a href="#chronology-6">2026 HOUSING EVENTS</a></li><li><a href="#chronology-7">AUGUST 2026</a></li><li><a href="#chronology-8">ACCESS TO SPECIALIST LEGAL HELP</a></li><li><a href="#chronology-9">WHAT THE CHRONOLOGY SHOWS</a></li><li><a href="#chronology-10">SHARING SILENCE</a></li><li><a href="#chronology-11">APPENDIX: ONLINE OBSERVATIONS</a></li></ol></nav>
+<section class="home-part" id="chronology-1"><h2>PART I: THE FOUNDATION</h2>
 <h3>1. Independent Living Program</h3>
 <p>My housing and support originally came through the <strong>Independent Living Program (ILP)</strong> after homelessness and significant mental-health difficulties.</p>
 <p>A social worker assisted me into the ILP. Access Housing, now Housing Choices Australia, provided the housing and Ruah provided support.</p>
@@ -349,8 +381,7 @@ padding-top: 3.5rem;
 <p>That history is important because I do not experience housing, disability support and mental health as completely separate issues.</p>
 <p>For someone with overlapping needs, a tenancy can provide an important physical foundation for stability, while maintaining that stability may also depend upon appropriate support, communication and accessible systems when circumstances change.</p>
 <p><strong>The housing remained.</strong></p><p><strong>The support did not.</strong></p>
-<hr>
-<h2>PART II: APPROXIMATELY 2017 ONWARD</h2>
+</section><section class="home-part" id="chronology-2"><h2>PART II: APPROXIMATELY 2017 ONWARD</h2>
 <h3>2. Previous support ceased</h3>
 <p>The support I had previously received ceased around <strong>2017</strong>.</p>
 <p>Over the years that followed, I increasingly tried to understand what had happened, what support remained available and which organisation or pathway could address my concerns.</p>
@@ -377,16 +408,14 @@ padding-top: 3.5rem;
 <p>I do not present that history as proof that Ruah, Housing Choices, or any single decision or event caused those outcomes. My circumstances were complex and involved multiple factors.</p>
 <p>It is nevertheless part of my lived experience that this deterioration occurred during a prolonged period in which previous support was no longer present, housing concerns remained unresolved and I was experiencing considerable difficulty navigating the systems around me.</p>
 <p>For me, that history demonstrates why continuity, accessible pathways and effective coordination can matter in practice.</p>
-<hr>
-<h2>PART III: AROUND 2023</h2>
+</section><section class="home-part" id="chronology-3"><h2>PART III: AROUND 2023</h2>
 <h3>6. Electrical fittings identified for replacement</h3>
 <p>At a building inspection around <strong>2023</strong>, deteriorating electrical fittings were acknowledged and listed as requiring replacement.</p>
 <p>This is important because the cracking electrical fittings were therefore not concerns first raised in 2026.</p>
 <p>One electrical fitting associated with an incident I reported as an electric shock was subsequently repaired.</p>
 <p>I have continued to report concerns about other fittings that had previously been identified as requiring replacement.</p>
 <p>This records the history as I experienced it and does not constitute an independent electrical assessment.</p>
-<hr>
-<h2>PART IV: 2025</h2>
+</section><section class="home-part" id="chronology-4"><h2>PART IV: 2025</h2>
 <h3>7. Early 2025: meeting with Nina Anderson and Jodie Harding</h3>
 <p>In <strong>early 2025</strong>, I met with <strong>Nina Anderson and Jodie Harding</strong> concerning the Ruah history.</p>
 <p>During that meeting, I was told that <strong>my case file was still open</strong>.</p>
@@ -436,8 +465,7 @@ padding-top: 3.5rem;
 <p>On <strong>17 December 2025</strong>, <strong>Louise Ardagh retired as Chair and Board Director of Ruah Community Services</strong>.</p>
 <p>Her retirement forms part of the organisational chronology during this period.</p>
 <p>I do not attribute her retirement to my dispute or the events involving me, as I do not have evidence establishing her reasons for retiring.</p>
-<hr>
-<h2>PART V: EARLY 2026</h2>
+</section><section class="home-part" id="chronology-5"><h2>PART V: EARLY 2026</h2>
 <h3>14. February 2026: further Housing Choices enquiry</h3>
 <p>In <strong>February 2026</strong>, I made another enquiry through the Housing Choices information line and with my then-new housing officer, Ruby Handley.</p>
 <p>I did not obtain the clarification I was seeking about the support available to me.</p>
@@ -445,8 +473,7 @@ padding-top: 3.5rem;
 <p>In <strong>March 2026</strong>, I escalated the matter to Housing Choices' complaints process.</p>
 <p>I received an acknowledgement indicating that the matter, including the question of available supports, would be investigated.</p>
 <p>I did not receive substantive written clarification at that point.</p>
-<hr>
-<h2>PART VI: 2026 HOUSING EVENTS</h2>
+</section><section class="home-part" id="chronology-6"><h2>PART VI: 2026 HOUSING EVENTS</h2>
 <h3>16. Fremantle Hospital involvement</h3>
 <p>During <strong>2026</strong>, hospital staff became involved in advocating in relation to my housing circumstances.</p>
 <p>My Fremantle Hospital case manager assisted me with communication, documentation and tenancy advocacy and was involved around the period of housing inspections.</p>
@@ -488,8 +515,7 @@ padding-top: 3.5rem;
 <p>During that inspection, the inspector noticed the damaged shower wall and asked what had happened to it.</p>
 <p>I explained that, from my experience, the water damage dated back to approximately <strong>2017</strong>.</p>
 <p>For me, this highlighted the contrast between the relatively limited tenant action formally recorded and the broader maintenance history I had been reporting.</p>
-<hr>
-<h2>PART VII: AUGUST 2026</h2>
+</section><section class="home-part" id="chronology-7"><h2>PART VII: AUGUST 2026</h2>
 <h3>21. Housing Choices support and appeal information</h3>
 <p>It was approximately <strong>August 2026</strong> before I received written material setting out support and appeal processes.</p>
 <p>The chronology therefore ran from discussions around <strong>October 2025 through to approximately August 2026</strong> before I received clear written information addressing those pathways.</p>
@@ -524,8 +550,7 @@ padding-top: 3.5rem;
 <p>These are different parts of the historical record and should each be described according to what the relevant evidence establishes.</p>
 <p>The criminal proceedings are now finished.</p>
 <p>The conviction is part of the record.</p><p>So is the history that preceded it.</p><p><strong>Both can be true.</strong></p>
-<hr>
-<h2>PART VIII: ACCESS TO SPECIALIST LEGAL HELP</h2>
+</section><section class="home-part" id="chronology-8"><h2>PART VIII: ACCESS TO SPECIALIST LEGAL HELP</h2>
 <h3>24. Mental-health legal assistance</h3>
 <p>During the broader dispute, I sought legal assistance appropriate to circumstances involving mental health, disability and community services.</p>
 <p>A specialist legal service associated with Ruah appeared potentially relevant to the type of assistance I needed.</p>
@@ -533,8 +558,7 @@ padding-top: 3.5rem;
 <p>I do not criticise the individual lawyers for observing conflict-of-interest requirements.</p>
 <p>For me, the experience exposed a practical difficulty: a person may seek specialist assistance because their dispute involves mental-health or community services, yet find that a service specialising in that area cannot assist because of its relationship with an organisation involved in the dispute.</p>
 <p>I also experienced difficulty finding appropriate assistance through other legal and community-law avenues.</p>
-<hr>
-<h2>PART IX: WHAT THE CHRONOLOGY SHOWS</h2>
+</section><section class="home-part" id="chronology-9"><h2>PART IX: WHAT THE CHRONOLOGY SHOWS</h2>
 <h3>25. Two organisations, different responsibilities</h3>
 <p>The Ruah and Housing Choices histories are separate and should not be artificially collapsed into a single allegation or a claim of shared responsibility.</p>
 <p>They nevertheless occurred within the same life.</p>
@@ -551,8 +575,7 @@ padding-top: 3.5rem;
 <p>My position is not that difficult lived experience automatically proves organisational wrongdoing.</p>
 <p>It is that difficult lived experience can contain information worth examining against the available records.</p>
 <p>That is also the standard I try to apply to my own account: distinguish what happened, what can be independently established, what I experienced, and what remains interpretation or unanswered question.</p>
-<hr>
-<h2>PART X: SHARING SILENCE</h2>
+</section><section class="home-part" id="chronology-10"><h2>PART X: SHARING SILENCE</h2>
 <h3>27. Why the record matters</h3>
 <p><strong>Sharing Silence originally developed from writing my memoir for personal reasons.</strong></p>
 <p>It was not created as a campaign against Ruah Community Services, Housing Choices Australia or any other organisation.</p>
@@ -566,8 +589,7 @@ padding-top: 3.5rem;
 <p><strong>Questions or opinions arising from those matters.</strong></p>
 <p><strong>What the available evidence does not establish.</strong></p>
 <p>Where the evidence stops, I try to stop with it.</p>
-<hr>
-<h2>APPENDIX: ONLINE OBSERVATIONS</h2>
+</section><section class="home-part" id="chronology-11"><h2>APPENDIX: ONLINE OBSERVATIONS</h2>
 <p>The following observations are preserved as part of my records but are separated from the main narrative because they do not carry the same evidentiary weight as correspondence, inspection records, official documents or court material.</p>
 <p>After I had begun publicly discussing my housing experience, I found that I was blocked on LinkedIn by the account of Housing Choices Australia CEO Leilani Frew.</p>
 <p>I can establish that I was blocked. I cannot establish why that decision was made, and I do not attribute a motive to it.</p>
@@ -575,6 +597,7 @@ padding-top: 3.5rem;
 <p>At different times, LinkedIn has displayed employees associated with Housing Choices or Ruah among my profile viewers. Website analytics have recorded traffic from Australian cities and, on one occasion, four sessions attributed to a Microsoft Teams-related referral source.</p>
 <p>These observations may establish what the relevant platform reported, but they do not establish the identity of anonymous visitors, why somebody visited, what was discussed internally, whether activity was coordinated, who shared a particular link, or what anybody thought.</p>
 <p>I therefore preserve these matters as observations rather than evidence of motive or internal organisational activity.</p>
+</section>
 </article>
 
  
@@ -590,7 +613,7 @@ const navData = [
 ];
 
 const grid = document.querySelector('.glitch-thumb-grid');
-navData.forEach(([url, caption]) => {
+if (grid) navData.forEach(([url, caption]) => {
   const thumb = document.createElement('a');
   thumb.className = 'glitch-thumb';
   thumb.href = url;
@@ -610,7 +633,7 @@ navData.forEach(([url, caption]) => {
     <textarea name="message" id="message" rows="6" required placeholder="Write your message here..." style="width: 100%; margin-bottom: 1em;"></textarea><br>
     
     <button type="submit" style="width: 100%;">Send Message</button>
-    <p style="font-size: 0.75em; color: #666; margin-top: 0.5em;">Your email won't be published. Only the operator sees your message.</p>
+    <p style="font-size: 0.75em; color: #b5c8d9; margin-top: 0.5em;">Your email won't be published. Only the operator sees your message.</p>
   </form>
 </div>
 

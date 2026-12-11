@@ -1,16 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="https://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://sharingsilence.net/</loc></url>
-  <url><loc>https://sharingsilence.net/memoir.html</loc></url>
-  <url><loc>https://sharingsilence.net/legal.html</loc></url>
-  <url><loc>https://sharingsilence.net/asd.html</loc></url>
-  <url><loc>https://sharingsilence.net/docs.html</loc></url>
-  <url><loc>https://sharingsilence.net/media.html</loc></url>
-  <url><loc>https://sharingsilence.net/pdf-001.html</loc></url>
-  <url><loc>https://sharingsilence.net/pdf-002.html</loc></url>
-  <url><loc>https://sharingsilence.net/pdf-003.html</loc></url>
-  <url><loc>https://sharingsilence.net/pdf-004.html</loc></url>
-  <url><loc>https://sharingsilence.net/pdf-005.html</loc></url>
-  <url><loc>https://sharingsilence.net/pdf-006.html</loc></url>
-  <url><loc>https://sharingsilence.net/tbc.html</loc></url>
+  <url><loc>https://sharingsilence.net/memoir</loc></url>
+  <url><loc>https://sharingsilence.net/legal</loc></url>
+  <url><loc>https://sharingsilence.net/asd</loc></url>
+  <url><loc>https://sharingsilence.net/docs</loc></url>
+  <url><loc>https://sharingsilence.net/media</loc></url>
+  <url><loc>https://sharingsilence.net/pdf-001</loc></url>
+  <url><loc>https://sharingsilence.net/pdf-002</loc></url>
+  <url><loc>https://sharingsilence.net/pdf-003</loc></url>
+  <url><loc>https://sharingsilence.net/pdf-004</loc></url>
+  <url><loc>https://sharingsilence.net/pdf-005</loc></url>
+  <url><loc>https://sharingsilence.net/pdf-006</loc></url>
+  <url><loc>https://sharingsilence.net/tbc</loc></url>
 </urlset>

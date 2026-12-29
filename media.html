@@ -223,6 +223,43 @@ a:hover {
     padding: 0.8rem 0.5rem;
   }
 }
+
+/* Public reports and records — scoped to this section only. */
+.housing-record .housing-stories{padding:1.3rem 1.25rem;border:1px solid #3b526b;border-top:2px solid #a74b54;background:rgba(6,10,17,.94);box-shadow:0 0 18px #1d528433;scroll-margin-top:8rem}
+.housing-stories h2{margin:0 0 .8rem;color:#a3d8ff}
+.housing-stories .stories-intro{color:#c4d1df;margin:.6rem 0 1rem}
+.story-list{display:grid;gap:.8rem}
+.housing-story{min-width:0;overflow:hidden;border:1px solid #344d65;border-left:3px solid #5b96c6;border-radius:.4rem;background:#0c1420;text-shadow:none}
+.housing-story.story-record{border-left-color:#ac8aca}
+.housing-story.story-organisation{border-left-color:#64a7b5}
+.housing-story.story-public{border-left-color:#bc717a}
+.housing-story summary{position:relative;display:flex;flex-direction:column;gap:.35rem;cursor:pointer;list-style:none;padding:1.05rem 3rem 1.05rem 1rem}
+.housing-story summary::-webkit-details-marker{display:none}
+.housing-story summary::after{content:"+";position:absolute;right:1rem;top:50%;transform:translateY(-50%);font-size:1.6rem;color:#a3d8ff;font-weight:400}
+.housing-story[open] summary::after{content:"−"}
+.housing-story[open] summary{border-bottom:1px solid #344d65;background:#101e2c}
+.housing-story summary:hover{background:#132235}
+.housing-story summary:focus-visible{outline:2px solid #a3d8ff;outline-offset:-4px}
+.housing-story .story-type{width:fit-content;max-width:100%;font-size:.72rem;line-height:1.35;letter-spacing:.035em;font-weight:600;color:#b8ddff;background:#1c3045;border-radius:.2rem;padding:.25rem .5rem}
+.story-record .story-type{color:#e3c9f7;background:#30263e}
+.story-organisation .story-type{color:#b6edf1;background:#1b343a}
+.story-public .story-type{color:#ffced3;background:#3c252e}
+.housing-story .story-title{font-size:1.12rem;line-height:1.35;font-weight:650;color:#e6f3ff}
+.housing-story .story-meta{font-size:.83rem;line-height:1.5;color:#b2c5d9}
+.story-body{padding:.9rem 1rem 1.1rem;overflow-wrap:anywhere}
+.story-body p{margin:.55rem 0 .8rem}
+.story-body strong{animation:none;text-shadow:none}
+.story-body .story-status{padding:.65rem .8rem;border-left:2px solid #8da7bf;background:#101d2a;color:#d2dfe9}
+.story-body .story-source-heading{font-weight:600;color:#a3d8ff;margin-top:1rem;margin-bottom:.25rem}
+.story-sources{margin:.25rem 0 0;padding-left:1.2rem}
+.story-sources li{margin:.4rem 0}
+.story-survey{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:.5rem;margin:1rem 0}
+.story-survey div{display:flex;justify-content:space-between;gap:.7rem;align-items:center;background:#142435;border:1px solid #354c62;border-radius:.3rem;padding:.6rem .75rem}
+.story-survey dt{font-size:.86rem;color:#d1dfed}
+.story-survey dd{margin:0;font-size:1.2rem;font-weight:700;color:#a3d8ff;white-space:nowrap}
+@media(max-width:600px){.housing-record .housing-stories{padding:1rem .65rem}.housing-story summary{padding:.9rem 2.5rem .9rem .8rem}.housing-story summary::after{right:.75rem}.story-body{padding:.8rem}.housing-story .story-title{font-size:1.04rem}}
+@media(prefers-reduced-motion:reduce){.housing-stories *{animation:none!important;transition:none!important}}
+
 </style>
   <meta name="description" content="A tenant's documented experience of community housing, property maintenance, disability accessibility and complaints handling in Western Australia." />
   <meta name="twitter:card" content="summary_large_image" />
@@ -322,6 +359,134 @@ a:hover {
 <ul><li><strong>Safe, suitable housing:</strong> a single-level home that meets my accessibility needs, with a manageable outdoor area and practical arrangements for safely containing my cats.</li><li><strong>Property safety:</strong> assessment and completion of outstanding maintenance, with reliable coordination and written confirmation of work undertaken.</li><li><strong>Disability-accessible communication:</strong> SMS or email, reasonable notice and arrangements that enable me to participate with appropriate support.</li><li><strong>Meaningful ILP support:</strong> clear information about available assistance and practical help accessing independent housing advocacy, tenancy advice and appropriate external review pathways.</li><li><strong>Complaint and appeal resolution:</strong> substantive written outcomes addressing the issues raised, including the disputed breach notice, with clear reasons and accessible review options.</li><li><strong>Historical accountability and restitution:</strong> proper consideration of my documented grievances and restitution claim, including the impact of prolonged unresolved issues on my wellbeing and independence.</li></ul>
 <p>I am seeking both practical improvements to my present circumstances and a fair process for addressing the past. My concern is with organisational responsibilities and processes, rather than individual employees. Safe housing, accessible support and effective dispute resolution should be practical outcomes, not simply policy objectives.</p></section>
 <section><h2>Policy and accountability</h2><p>Housing Choices Australia has published a whistleblower policy. Its scope and protections are relevant to questions about how concerns are received and handled. Whether a particular disclosure qualifies for protection depends on the circumstances.</p><p><a href="https://www.housingchoices.org.au/wp-content/uploads/2022/06/Whistleblower-Policy.pdf" target="_blank" rel="noopener noreferrer">Housing Choices Australia — Whistleblower Policy</a> (previously referenced version; current status not verified).</p><p>This page records my lived experience and concerns. It is not a finding by a court or regulator.</p><p>Related context: <a href="/asd">Ruah Community Services</a> · <a href="/legal">Timeline of events</a> · <a href="/docs">Supporting documents</a>.</p></section>
+<!-- PUBLIC REPORTS AND RECORDS: add future entries using the same <details> structure. -->
+<section class="housing-stories" id="housing-choices-horror-stories" aria-labelledby="housing-stories-heading">
+  <h2 id="housing-stories-heading">Housing Choices Horror Stories</h2>
+  <p class="stories-intro">This section brings together publicly reported experiences, complaints, historical records and organisational acknowledgements involving Housing Choices Australia and its predecessor in Western Australia, Access Housing. Independent reporting, individual accounts and statements are identified by source type. Allegations and reported experiences are not necessarily independently established findings. Historical reports do not establish current conditions, and the entries do not in themselves establish systemic misconduct or unlawful conduct.</p>
+  <p class="stories-intro">Select a story to read the summary, relevant responses and original sources.</p>
+  <div class="story-list">
+    <details class="housing-story story-media">
+      <summary>
+        <span class="story-type">Independent media reporting</span>
+        <span class="story-title">Harvey Coyne: Facing eviction while seriously ill</span>
+        <span class="story-meta">Perth, Western Australia · March–August 2025 · SBS/NITV, Guardian Australia, Overland</span>
+      </summary>
+      <div class="story-body">
+        <p>SBS/NITV reported on a Noongar man who had previously experienced homelessness and was facing a no-grounds termination of his community housing tenancy while dealing with serious illness and awaiting major heart surgery. His advocates warned that losing his home could jeopardise his health and return him to homelessness.</p><p>Guardian Australia subsequently reported that he was disputing the eviction in court. An August commentary in Overland used his case to examine community housing policy and tenant protections.</p><p><strong>Housing Choices Australia's response:</strong> The provider told NITV it could not discuss the individual tenancy for privacy reasons. It described tenancy termination as a last resort and said tenants receive information about support and alternative accommodation. It told the Guardian that ongoing proceedings and privacy prevented a case-specific comment; it said it was committed to sustaining tenancies and had previously told advocates it was working with the state government on a housing solution.</p><p class="story-status"><strong>Outcome:</strong> The final court outcome and his current housing circumstances have not been established.</p>
+        <p class="story-source-heading">Sources</p>
+        <ul class="story-sources"><li><a href="https://www.sbs.com.au/nitv/article/harvey-has-a-serious-heart-condition-and-needs-surgery-his-landlord-has-served-him-a-no-grounds-eviction/ibdru6o02" target="_blank" rel="noopener noreferrer">SBS/NITV · 6 March 2025</a></li><li><a href="https://www.theguardian.com/australia-news/2025/jun/29/harvey-coyne-is-facing-triple-heart-bypass-surgery-his-social-housing-provider-wants-to-evict-him" target="_blank" rel="noopener noreferrer">Guardian Australia · 29 June 2025</a></li><li><a href="https://overland.org.au/2025/08/housing-choices-but-for-whom-on-the-rise-of-community-housing-organisations/" target="_blank" rel="noopener noreferrer">Overland (commentary) · 4 August 2025</a></li></ul>
+      </div>
+    </details>
+    <details class="housing-story story-media">
+      <summary>
+        <span class="story-type">Independent media reporting</span>
+        <span class="story-title">South Perth: Neighbourhood safety concerns</span>
+        <span class="story-meta">South Perth, Western Australia · 6 March 2025 · PerthNow</span>
+      </summary>
+      <div class="story-body">
+        <p>PerthNow reported that neighbours of a community housing property managed by Housing Choices Australia had raised repeated concerns about disturbances, rubbish and their sense of safety. Residents described disrupted sleep and frustration with the complaints process.</p><p><strong>Housing Choices Australia's response:</strong> The organisation said it was aware of the concerns, was working with those involved and had arranged a case conference with the tenant and their supports. It declined to disclose specific details on privacy grounds. The Department of Communities also told PerthNow it had contacted the provider and was advised that steps were being taken.</p><p class="story-status"><strong>Outcome:</strong> The final resolution is unknown.</p>
+        <p class="story-source-heading">Sources</p>
+        <ul class="story-sources"><li><a href="https://www.perthnow.com.au/wa/perth/central/central/south-perth-taxpayers-fed-up-with-antisocial-behaviour-taking-over-their-city-c-17859194" target="_blank" rel="noopener noreferrer">PerthNow · 6 March 2025</a></li></ul>
+      </div>
+    </details>
+    <details class="housing-story story-media">
+      <summary>
+        <span class="story-type">Independent media reporting</span>
+        <span class="story-title">Kenwick: Residents concerned about their safety</span>
+        <span class="story-meta">Kenwick, Western Australia · 14 March 2025 · PerthNow</span>
+      </summary>
+      <div class="story-body">
+        <p>Eight days after its South Perth article, PerthNow reported concerns from three neighbours at a different complex in Kenwick. They described feeling unsafe and said the situation was affecting their everyday activities, sleep and wellbeing. Their accounts related to a unit managed by Housing Choices Australia.</p><p><strong>Housing Choices Australia's response:</strong> Its executive director apologised to the affected neighbours, confirmed the matter was being investigated and said the organisation needed to follow applicable policy, procedure and legislation to avoid undermining any action.</p><p class="story-status"><strong>Outcome:</strong> The final resolution is unknown. This is a separate report from Harvey Coyne's case.</p>
+        <p class="story-source-heading">Sources</p>
+        <ul class="story-sources"><li><a href="https://www.perthnow.com.au/community-news/housing-choices-australia-says-all-we-can-do-is-say-sorry-neighbours-crippled-in-fear-by-tenants-behaviour-c-17950750" target="_blank" rel="noopener noreferrer">PerthNow · 14 March 2025</a></li></ul>
+      </div>
+    </details>
+    <details class="housing-story story-public">
+      <summary>
+        <span class="story-type">Unverified public account · Source check pending</span>
+        <span class="story-title">Dandenong: Rubbish and neighbourhood concerns (unverified)</span>
+        <span class="story-meta">Dandenong, Victoria · Supplied date: 26 December 2026 · Melbourne Name and Shame</span>
+      </summary>
+      <div class="story-body">
+        <p>A supplied Facebook link is attributed to the Melbourne Name and Shame page. The original post requires a login to view, so its contents, date and any connection to Housing Choices Australia have not been independently confirmed.</p><p class="story-status"><strong>Verification status:</strong> A substantive summary is withheld pending inspection of the source. This is not an established finding.</p>
+        <p class="story-source-heading">Sources</p>
+        <ul class="story-sources"><li><a href="https://www.facebook.com/permalink.php?story_fbid=pfbid023A4nKurTUqaGMBdkBxqoTj7b4rq5SCJkE8pT5rQ6GReBu1EZL3TJ9SxN9GkWXU8el&amp;id=100063009770915" target="_blank" rel="noopener noreferrer">Facebook · Supplied post link (login may be required)</a></li></ul>
+      </div>
+    </details>
+    <details class="housing-story story-media">
+      <summary>
+        <span class="story-type">Historical media reporting</span>
+        <span class="story-title">Queens Walk: Residents raise maintenance and accessibility concerns</span>
+        <span class="story-meta">Hobart, Tasmania · 23 October 2022 · Togatus</span>
+      </summary>
+      <div class="story-body">
+        <p>In 2022, Togatus reported residents' concerns at the Queens Walk complex, then overseen by Housing Choices Tasmania. A resident described problems with mould, flooding, locks, lighting, pathways and disability access, along with challenges getting maintenance complaints addressed. The article also raised questions about consultation and access to information about proposed renovations.</p><p class="story-status"><strong>Historical context:</strong> These are accounts from 2022. The article does not establish the condition of the complex today, and a final resolution of the individual concerns has not been confirmed.</p>
+        <p class="story-source-heading">Sources</p>
+        <ul class="story-sources"><li><a href="https://www.togatus.com.au/queens-walk-residents-are-ready-for-an-uprising-against-poor-management-and-poor-treatment/" target="_blank" rel="noopener noreferrer">Togatus · 23 October 2022</a></li></ul>
+      </div>
+    </details>
+    <details class="housing-story story-media">
+      <summary>
+        <span class="story-type">Historical media reporting</span>
+        <span class="story-title">Chloe Cooper: Mould and unresolved maintenance responsibilities</span>
+        <span class="story-meta">Victoria · 6 March 2023 · Guardian Australia</span>
+      </summary>
+      <div class="story-body">
+        <p>Guardian Australia reported that Chloe Cooper, a participant in Victoria's Homelessness to a Home program, experienced ongoing mould in accommodation managed by Housing Choices Australia and uncertainty about her longer-term housing.</p><p><strong>Housing Choices Australia's response:</strong> It attributed repair difficulties to structural leaks involving an owners corporation and a neighbouring owner. It apologised for her experience, said she did not have to leave when her lease expired, and reported that it had found permanent housing for 153 of its 163 program clients.</p><p class="story-status"><strong>Historical context:</strong> The article describes her circumstances in March 2023; subsequent repairs and housing outcomes have not been established.</p>
+        <p class="story-source-heading">Sources</p>
+        <ul class="story-sources"><li><a href="https://www.theguardian.com/australia-news/2023/mar/06/now-youre-evicting-them-victorians-in-life-changing-housing-scheme-face-homelessness-again" target="_blank" rel="noopener noreferrer">Guardian Australia · 6 March 2023</a></li></ul>
+      </div>
+    </details>
+    <details class="housing-story story-media">
+      <summary>
+        <span class="story-type">Independent media investigation</span>
+        <span class="story-title">Swift Walk: Affordable housing, but affordable for whom?</span>
+        <span class="story-meta">Kensington, Melbourne, Victoria · 13 July 2026 · ABC Four Corners</span>
+      </summary>
+      <div class="story-body">
+        <p>ABC Four Corners examined an affordable rental development operated by Assemble with Housing Choices Australia as its charity housing partner. The investigation found that eligibility and rent affordability requirements could leave a narrow range of incomes able to qualify for some homes. It reported that approximately 18 of the 181 affordable apartments were vacant seven months after completion, and described an applicant whose application was declined.</p><p><strong>Assemble's response:</strong> The developer said its market rents were independently valued, more than 90% of affordable apartments had been leased, and it did not receive subsidies for the affordable homes while they remained vacant. Its managing director expected the remaining homes to be occupied soon.</p><p class="story-status"><strong>Context:</strong> The investigation concerns affordability and access to a particular housing scheme. It is not a finding of unlawful conduct; the vacancy figure refers to the time of the report.</p>
+        <p class="story-source-heading">Sources</p>
+        <ul class="story-sources"><li><a href="https://www.abc.net.au/news/2026-07-13/many-affordable-rental-listings-too-expensive-for-most-in-need/106902620" target="_blank" rel="noopener noreferrer">ABC Four Corners · 13 July 2026</a></li></ul>
+      </div>
+    </details>
+    <details class="housing-story story-record">
+      <summary>
+        <span class="story-type">Historical parliamentary record</span>
+        <span class="story-title">Access Housing: Historical concerns recorded in WA Parliament</span>
+        <span class="story-meta">Kelmscott, Western Australia · 22 May 2013 · WA Parliamentary Hansard</span>
+      </summary>
+      <div class="story-body">
+        <p>In the Legislative Assembly, Dr Tony Buti raised concerns from residents of a Streich Avenue complex regarding safety and alleged disruptive behaviour. He recounted correspondence from Access Housing in which the provider acknowledged continuing safety problems despite steps to address them.</p><p><strong>Access Housing's response:</strong> The letter read into Hansard described regular attendance by tenancy management, involvement of police where applicable, and steps to enforce tenancy agreements. The provider also said it would reconsider physical safety measures, including fencing. Buti reported that short-term security arrangements were planned.</p><p>The WA Government's community housing register identifies Access Housing Australia Limited as the former registered name of Housing Choices Western Australia Limited.</p><p class="story-status"><strong>Historical context:</strong> Hansard records what was said in Parliament, not an adjudication of the allegations or evidence of present conditions. This complex is not being linked to my own tenancy.</p>
+        <p class="story-source-heading">Sources</p>
+        <ul class="story-sources"><li><a href="https://www.parliament.wa.gov.au/Hansard%5Chansard.nsf/0/f5f49cd998bdfce748257bbe0018d548/%24FILE/A39%20S1%2020130522%20p987b-1010a.pdf#page=13" target="_blank" rel="noopener noreferrer">WA Parliamentary Hansard · 22 May 2013 · extract page 13</a></li><li><a href="https://www.wa.gov.au/government/document-collections/housing-investors-and-partners-community-housing-organisations" target="_blank" rel="noopener noreferrer">WA Government · Community housing provider register</a></li></ul>
+      </div>
+    </details>
+    <details class="housing-story story-organisation">
+      <summary>
+        <span class="story-type">Organisational acknowledgement</span>
+        <span class="story-title">Housing Choices Australia's own resident survey</span>
+        <span class="story-meta">National · 2025 survey, published Autumn 2026 · Home Stories</span>
+      </summary>
+      <div class="story-body">
+        <p>Housing Choices Australia published results from 2,362 respondents, representing 31% of households. A majority reported satisfaction in each of the following measures, while the organisation acknowledged room for improvement.</p><dl class="story-survey"><div><dt>Overall satisfaction</dt><dd>75%</dd></div><div><dt>Condition of home</dt><dd>77%</dd></div><div><dt>Repairs and maintenance</dt><dd>72%</dd></div><div><dt>Residents’ rights upheld</dt><dd>73%</dd></div><div><dt>Communication</dt><dd>71%</dd></div><div><dt>Neighbourhood</dt><dd>78%</dd></div></dl><p><strong>Announced improvements:</strong> Housing Choices said it needed to improve contact, communication, maintenance and complaints procedures and pay closer attention to resident feedback. It outlined a dedicated Complaints Officer role, clearer procedures, updates and staff training, as well as changes to customer service and repair coordination.</p><p>The Winter 2026 newsletter reported subsequent feedback from 1,400 households in a June pulse survey. Of these, 84% reported respectful and professional treatment, 72% were satisfied with response times and 64% were happy with the result of their enquiry. Housing Choices also reported plans to review survey and focus-group feedback for further improvements.</p><p class="story-status"><strong>Context:</strong> These are provider-published survey results and planned improvements, not an individual tenant account or a regulatory finding.</p>
+        <p class="story-source-heading">Sources</p>
+        <ul class="story-sources"><li><a href="https://online.flippingbook.com/view/138095373/" target="_blank" rel="noopener noreferrer">Housing Choices WA Home Stories · Autumn 2026 · page 3</a></li><li><a href="https://online.flippingbook.com/view/456262774/3/" target="_blank" rel="noopener noreferrer">Housing Choices WA Home Stories · Winter 2026 · page 3</a></li></ul>
+      </div>
+    </details>
+    <details class="housing-story story-public">
+      <summary>
+        <span class="story-type">Unverified public accounts</span>
+        <span class="story-title">Public tenant and neighbour accounts</span>
+        <span class="story-meta">Various locations and dates · ProductReview and Reddit (Perth)</span>
+      </summary>
+      <div class="story-body">
+        <p>Public reviews on ProductReview describe individual experiences and concerns involving repair work, communication, bond disputes and safety-related complaints. These are self-selected personal accounts rather than a representative measure of all tenants' experiences.</p><p>A Reddit contributor in Perth also described a prolonged complaints process concerning neighbouring accommodation. In a later update, the contributor said the tenancy had ended for unpaid rent rather than the behaviour complained of. The earlier posts and the update are treated as one contributor's account, not separate cases.</p><p class="story-status"><strong>Verification:</strong> The posts were accessible, but their underlying claims and outcomes have not been independently verified. They should not be treated as findings of fact about the provider or any individual.</p>
+        <p class="story-source-heading">Sources</p>
+        <ul class="story-sources"><li><a href="https://www.productreview.com.au/listings/housing-choices-australia" target="_blank" rel="noopener noreferrer">ProductReview · Housing Choices Australia reviews (various dates)</a></li><li><a href="https://www.reddit.com/r/perth/comments/1sgktf2/housing_choices_somewhat_of_a_success_story_in/" target="_blank" rel="noopener noreferrer">Reddit · r/perth · Contributor update, 2026</a></li></ul>
+      </div>
+    </details>
+  </div>
+</section>
 <h2>Video archive</h2><p>These videos document the wider experiences behind Sharing Silence.</p>
 <style>
   .yt-stack{max-width:960px;margin:0 auto;padding:1rem;display:grid;gap:1.25rem}

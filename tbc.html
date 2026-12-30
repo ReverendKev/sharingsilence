@@ -253,6 +253,17 @@ padding-top: 3.5rem;
   </style>
   <meta name="description" content="A placeholder for future updates to Sharing Silence." />
   <meta name="twitter:card" content="summary_large_image" />
+
+<style>
+/* Keep the expanded site navigation usable at narrow widths. */
+.top-banner { box-sizing: border-box; }
+@media (max-width: 600px) {
+  .top-banner { gap: .25rem .65rem; padding: .45rem .4rem; }
+  .top-banner a { padding: .35rem .15rem; white-space: nowrap; }
+  body { padding-top: 5rem; }
+}
+</style>
+<style>.top-banner { z-index: 10000; }</style>
 </head>
 <body>
 
@@ -265,6 +276,7 @@ padding-top: 3.5rem;
   <a href="/memoir">HERE</a>
   <a href="/docs">?</a>
  <a href="/media">WATCHING?</a>
+  <a href="/stories">STORIES</a>
 </div>
 
 <div role="main" style="position: fixed; inset: 0; width: 100vw; height: 100vh; margin: 0; padding: 0; overflow: hidden; z-index: 9999;">

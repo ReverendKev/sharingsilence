@@ -669,6 +669,16 @@ padding-top: 3.5rem;
   ]
 }
 </script>
+
+<style>
+/* Keep the expanded site navigation usable at narrow widths. */
+.top-banner { box-sizing: border-box; }
+@media (max-width: 600px) {
+  .top-banner { gap: .25rem .65rem; padding: .45rem .4rem; }
+  .top-banner a { padding: .35rem .15rem; white-space: nowrap; }
+  body { padding-top: 5rem; }
+}
+</style>
 </head>
 <body>
 <audio id="bgAudio" loop>
@@ -703,6 +713,7 @@ isPlaying = !isPlaying;
   <a href="/memoir">MEMOIR</a>
 <a href="/docs">DOCS</a>
 	<a href="/media">HCAU</a>
+	<a href="/stories">STORIES</a>
 	<a href="/tbc">.</a>
 </div>
 
